@@ -1,206 +1,190 @@
 <div align="center">
 
-# Sameer John
+<img src="https://raw.githubusercontent.com/sameerjohn1/sameerjohn1/main/assets/banner.svg" width="100%" alt="Sameer John - Frontend-Focused Full Stack Developer"/>
 
-**Frontend-Focused Full Stack Developer** &nbsp;·&nbsp; React.js · Next.js · TypeScript · Node.js
-
-Lahore, Pakistan &nbsp;·&nbsp; Remote or on-site &nbsp;·&nbsp; Full-time or contract &nbsp;·&nbsp; Immediate joiner
+<a href="https://sameer-john-portfolio.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=50&lines=Building+fast%2C+scalable+MERN+web+apps;React.js+%C2%B7+Next.js+%C2%B7+TypeScript;REST+APIs+%C2%B7+Auth+%C2%B7+AI+integrations;Open+to+work+%E2%80%94+Remote+or+Lahore" alt="Typing intro"/></a>
 
 <br/>
 
-<a href="https://sameer-john-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0F14?style=for-the-badge&labelColor=161B22&logo=vercel&logoColor=3FB950" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sameer-john-dev/"><img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&labelColor=161B22&logo=linkedin&logoColor=3FB950" alt="LinkedIn"/></a>
-<a href="mailto:sameerprogrammer5@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F14?style=for-the-badge&labelColor=161B22&logo=gmail&logoColor=3FB950" alt="Email"/></a>
-<a href="https://github.com/sameerjohn1"><img src="https://img.shields.io/badge/GitHub-0B0F14?style=for-the-badge&labelColor=161B22&logo=github&logoColor=3FB950" alt="GitHub"/></a>
+<a href="https://sameer-john-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A1A44?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sameer-john-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sameerprogrammer5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-1D4ED8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/Open%20to%20Work-22C55E?style=for-the-badge" alt="Open to Work"/>
 
 </div>
 
----
+<br/>
 
 ## About
 
-I'm a frontend-focused full stack developer with **2+ years** of experience building web applications on the **MERN** stack. My core is **React.js** and **Next.js** (App Router, SSR/SSG) with **TypeScript**, and I also build and integrate backend APIs using **Node.js**, **Express.js** and **MongoDB**.
+Full Stack Developer with **2+ years** of experience, strongest on the frontend with **React.js** and **Next.js**. I turn product ideas into fast, accessible and maintainable interfaces, and back them with clean Node.js APIs.
 
-Most of that experience comes from **Deutics Global**, where I worked on **Camzify**, an AI-powered surveillance platform. I joined as a React.js intern and progressed to **Associate Frontend Developer**, shipping **20+ React components** that are still live in production, integrating **15+ REST APIs** with **RTK Query** and **TanStack Query**, and reducing unnecessary re-renders by roughly **40%** through memoization and better hook patterns.
+At **Deutics Global** I worked on **Camzify**, an AI-powered surveillance platform: I owned 20+ React components, integrated 15+ REST APIs with RTK Query and TanStack Query, and cut unnecessary re-renders by about 40% in production. Outside work I build and ship my own products, from an embeddable AI support chatbot to a multi-restaurant QR menu platform.
 
-Alongside that I build and ship products end to end — from an embeddable **AI support chatbot** with **JWT authentication** to a **QR-based restaurant menu** running on JSON data, deployed on **Vercel**. I care about component architecture that stays maintainable as a product grows, type safety across the stack, and interfaces that hold up against real data and real users.
-
----
-
-## By the numbers
-
-<table>
+<table align="center">
   <tr>
-    <td align="center" width="25%"><h3>2+</h3><sub>years of experience</sub></td>
-    <td align="center" width="25%"><h3>20+</h3><sub>React components shipped</sub></td>
-    <td align="center" width="25%"><h3>15+</h3><sub>REST APIs integrated</sub></td>
-    <td align="center" width="25%"><h3>~40%</h3><sub>fewer re-renders</sub></td>
+    <td align="center" width="25%"><h2>2+</h2><sub>Years of experience</sub></td>
+    <td align="center" width="25%"><h2>40%</h2><sub>Fewer re-renders in production</sub></td>
+    <td align="center" width="25%"><h2>20+</h2><sub>React components owned</sub></td>
+    <td align="center" width="25%"><h2>15+</h2><sub>REST APIs integrated</sub></td>
   </tr>
 </table>
 
----
+<br/>
 
-## What I do
+## What I Do
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>Frontend</h4>
-      React.js and Next.js applications in TypeScript, built as reusable components with clear state boundaries. Performance work with memoization, lazy loading and code splitting; responsive layouts from Figma designs; accessible, cross-browser interfaces.
+      <h4>Frontend Engineering</h4>
+      Responsive React.js and Next.js apps with TypeScript, Tailwind CSS, Redux Toolkit and TanStack Query, tuned for performance with memoization, lazy loading and code splitting.
     </td>
     <td width="33%" valign="top">
       <h4>Backend and APIs</h4>
-      REST APIs with Node.js, Express.js and MongoDB: Mongoose schema design, JWT authentication with bcrypt hashing, protected routes, role-based access and consistent error handling.
+      REST APIs with Node.js, Express and MongoDB, including JWT authentication, protected routes and role-based access control.
     </td>
     <td width="33%" valign="top">
-      <h4>Integrations</h4>
-      Product features built on third-party services — Google Gemini for AI features, Stripe for payments, Resend for transactional email, and Scalekit for multi-organisation authentication.
+      <h4>AI and Integrations</h4>
+      Products with Google Gemini and OpenRouter, Stripe payments, and transactional email with Resend.
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-## Tech stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,html,css,materialui,bootstrap,figma,git&theme=dark&perline=12" alt="Frontend and design"/>
+<sub><b>FRONTEND</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,bootstrap,figma&theme=dark&perline=10" alt="Frontend icons"/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman,github,vscode,vercel,vite,npm&theme=dark&perline=12" alt="Backend, tooling and deployment"/>
+<br/><br/>
+
+<sub><b>BACKEND AND DATABASE</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark&perline=10" alt="Backend icons"/>
+
+<br/><br/>
+
+<sub><b>TOOLS AND DEPLOYMENT</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark&perline=10" alt="Tools icons"/>
 
 </div>
 
 <br/>
 
-| Area | Working knowledge |
-| :--- | :--- |
-| **Languages** | JavaScript (ES6+), TypeScript, HTML5, CSS3 |
-| **Frontend** | React.js, Next.js (App Router, SSR/SSG), React Hooks, Server &amp; Client Components, Context API |
-| **State &amp; data** | Redux Toolkit, RTK Query, TanStack Query, Axios, REST API integration, caching |
-| **Styling** | Tailwind CSS, Material UI, Bootstrap, responsive and mobile-first layouts, Figma handoff |
-| **Performance** | Memoization (`React.memo`, `useMemo`, `useCallback`), lazy loading, code splitting |
-| **Backend** | Node.js, Express.js, REST API design, middleware, validation, error handling |
-| **Database** | MongoDB, Mongoose (schema design), MongoDB Atlas |
-| **Auth &amp; security** | JWT, bcrypt, protected routes, role-based access control |
-| **Integrations** | Google Gemini API, OpenRouter, Stripe Checkout, Resend, EmailJS, Scalekit |
-| **Tooling** | Git, GitHub, Vercel, Postman, VS Code, npm, Figma |
-
-<details>
-<summary><b>Production experience vs. currently learning</b></summary>
+| | |
+|---|---|
+| **Frontend** | React.js, Next.js (App Router, SSR/SSG), JavaScript (ES6+), TypeScript, HTML5, CSS3 |
+| **State and Data** | Redux Toolkit, RTK Query, TanStack Query, Context API |
+| **Styling** | Tailwind CSS, Material UI, Styled Components, Bootstrap, Responsive Design |
+| **Performance** | Memoization, Lazy Loading, Code Splitting, React Hooks |
+| **Backend** | Node.js, Express.js, MongoDB, Mongoose, REST API Design |
+| **Auth and Security** | JWT, bcrypt, Protected Routes, Role-Based Access Control |
+| **AI and Integrations** | Google Gemini API, OpenRouter, Stripe, Resend, EmailJS |
+| **Tools** | Git, GitHub, Vercel, Postman, VS Code, Figma |
 
 <br/>
 
-**Used in production work:** React.js · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux Toolkit · RTK Query · TanStack Query · Node.js · Express.js · MongoDB · Mongoose · REST APIs · JWT · Vercel
-
-**Currently learning:** automated testing with Jest and React Testing Library, and containerised deployments with Docker. Not claimed as production experience.
-
-</details>
-
----
-
-## Featured projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>QR Digital Menu Platform</h4>
-      Digital menu for multiple restaurants, opened by scanning a QR code at the table, with an English/Urdu interface and a WhatsApp link for customer enquiries.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-0B0F14?style=flat-square&labelColor=161B22&logo=nextdotjs&logoColor=3FB950" alt="Next.js"/>
-      <img src="https://img.shields.io/badge/TypeScript-0B0F14?style=flat-square&labelColor=161B22&logo=typescript&logoColor=3FB950" alt="TypeScript"/><br/><br/>
-      <a href="https://digital-menu-system-lime.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/digital-menu-system">Source</a>
+      <h3>QR Digital Menu Platform</h3>
+      Multi-restaurant digital menu with table ordering, bilingual support and WhatsApp ordering.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/><br/><br/>
+      <a href="https://digital-menu-system-lime.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/digital-menu-system">Source</a>
     </td>
     <td width="50%" valign="top">
-      <h4>AI Customer Support Chatbot</h4>
-      Embeddable support widget for any site, with multi-organisation authentication through Scalekit and answers generated by Google Gemini.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-0B0F14?style=flat-square&labelColor=161B22&logo=nextdotjs&logoColor=3FB950" alt="Next.js"/>
-      <img src="https://img.shields.io/badge/Gemini_API-0B0F14?style=flat-square&labelColor=161B22&logo=googlegemini&logoColor=3FB950" alt="Gemini API"/>
-      <img src="https://img.shields.io/badge/JWT_Auth-0B0F14?style=flat-square&labelColor=161B22&logo=jsonwebtokens&logoColor=3FB950" alt="JWT authentication"/><br/><br/>
-      <a href="https://ai-customer-support-six-ebon.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/Ai-Customer-Support">Source</a>
+      <h3>AI Customer Support Chatbot</h3>
+      Embeddable AI support chatbot with multi-organisation authentication, powered by Google Gemini.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/><br/><br/>
+      <a href="https://ai-customer-support-six-ebon.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/Ai-Customer-Support">Source</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>MERN E-commerce Store</h4>
-      Product catalogue, cart and Stripe checkout, an admin dashboard for managing products and orders, and an AI shopping assistant.<br/><br/>
-      <img src="https://img.shields.io/badge/React-0B0F14?style=flat-square&labelColor=161B22&logo=react&logoColor=3FB950" alt="React"/>
-      <img src="https://img.shields.io/badge/Node.js-0B0F14?style=flat-square&labelColor=161B22&logo=nodedotjs&logoColor=3FB950" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/Stripe-0B0F14?style=flat-square&labelColor=161B22&logo=stripe&logoColor=3FB950" alt="Stripe"/><br/><br/>
-      <a href="https://mern-ecommerce-store-liard.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/mern-ecommerce-store">Source</a>
+      <h3>MERN E-commerce Store</h3>
+      Full e-commerce flow with Stripe payments, an admin dashboard and an AI shopping assistant.<br/><br/>
+      <img src="https://img.shields.io/badge/MERN-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/><br/><br/>
+      <a href="https://mern-ecommerce-store-liard.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/mern-ecommerce-store">Source</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Grocery Delivery Platform</h4>
-      MERN grocery delivery application with product search, cart management, order flow and Stripe-powered checkout.<br/><br/>
-      <img src="https://img.shields.io/badge/React-0B0F14?style=flat-square&labelColor=161B22&logo=react&logoColor=3FB950" alt="React"/>
-      <img src="https://img.shields.io/badge/Express-0B0F14?style=flat-square&labelColor=161B22&logo=express&logoColor=3FB950" alt="Express"/>
-      <img src="https://img.shields.io/badge/MongoDB-0B0F14?style=flat-square&labelColor=161B22&logo=mongodb&logoColor=3FB950" alt="MongoDB"/><br/><br/>
-      <a href="https://mern-grocery-delivery-platform-ooo5.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/mern-grocery-delivery-platform">Source</a>
+      <h3>Grocery Delivery Platform</h3>
+      MERN grocery delivery application with Stripe checkout.<br/><br/>
+      <img src="https://img.shields.io/badge/MERN-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/><br/><br/>
+      <a href="https://mern-grocery-delivery-platform.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/sameerjohn1/mern-grocery-delivery-platform">Source</a>
     </td>
+  </tr>
+  <tr>
   </tr>
 </table>
 
-<div align="center"><sub>More projects and case studies on my <a href="https://sameer-john-portfolio.vercel.app/">portfolio</a>.</sub></div>
+<div align="center"><a href="https://sameer-john-portfolio.vercel.app/"><b>See all projects in my portfolio →</b></a></div>
 
----
+<br/>
 
 ## Experience
 
-**Junior MERN Stack Developer (Contract)** · Sprouto Group, Lahore &nbsp;—&nbsp; *May 2026 – June 2026*
+**Backend Developer (MERN Stack)** · Freelance, Remote &nbsp;|&nbsp; *Sep 2026 – Nov 2026*
+- Built the backend of a travel-planning platform from scratch with Node.js, Express and MongoDB Atlas, and agreed REST API contracts with the frontend developer.
+- Implemented JWT authentication (register, login, protected /auth/me, logout) with bcrypt password hashing.
+- Designed Mongoose schemas for User, Trip, Itinerary, Destination and Activity, and moved static frontend data into MongoDB with a custom seed script.
+- Deployed the API on Vercel.
 
-- Built transactional email with the Resend API on a Node.js and Express.js backend and wired it into the React.js frontend.
-- Tightened protected-route handling so unauthorised users are blocked on both client and server.
-- Applied code splitting and refactored repeated UI into reusable components.
+**Junior MERN Stack Developer (Contract)** · Sprouto Group, Lahore &nbsp;|&nbsp; *May 2026 – Jun 2026*
+- Built transactional email with the Resend API on the Node.js/Express backend and connected it to the React.js frontend.
+- Tightened protected-route handling so unauthorized users are properly blocked.
+- Reduced bundle size with code splitting and more reusable components.
 
-**Full Stack Developer** · Freelance, Remote &nbsp;—&nbsp; *November 2025 – April 2026*
+**Full Stack Developer** · Freelance, Remote &nbsp;|&nbsp; *Nov 2025 – Apr 2026*
+- Shipped two projects on my own, both live on Vercel: an AI customer support chatbot (Next.js, Google Gemini, Scalekit) and a MERN expense tracker.
+- Worked with the Next.js App Router, SSR/SSG, TypeScript, JWT flows and multi-organisation authentication.
 
-- Built and shipped two products end to end: an AI customer support chatbot (Next.js, Google Gemini, Scalekit) and a MERN expense tracker.
-- Worked with the Next.js App Router, SSR/SSG and TypeScript, plus multi-organisation authentication with Scalekit.
+**Associate Frontend Developer** · Deutics Global (Camzify), Lahore &nbsp;|&nbsp; *May 2024 – Oct 2025*
+- Grew from Intern to Trainee to Associate on an AI-powered surveillance platform.
+- Owned 20+ React components that are still live in production.
+- Cut unnecessary re-renders by about 40% with memoization and better hook patterns.
+- Integrated 15+ REST APIs using RTK Query and TanStack Query.
 
-**Deutics Global (Camzify)** · Lahore &nbsp;—&nbsp; *May 2024 – October 2025*
+<br/>
 
-Frontend developer on an AI-powered surveillance platform, progressing from intern to associate:
-
-- **Associate Frontend Developer** (Oct 2024 – Oct 2025): owned 20+ React components that remain in production. Cut unnecessary re-renders by roughly 40% with memoization and improved hook patterns, and integrated 15+ REST APIs with RTK Query and TanStack Query, including caching and error states.
-- **Development Trainee** (Aug 2024 – Oct 2024): contributed to feature work and bug fixes alongside the frontend team.
-- **React.js Intern** (May 2024 – Jul 2024): built UI components and learned the team's component and state conventions.
-
----
-
-## Certification
-
-**Certified MERN Stack Developer** · Vvork Cloud Technologies &nbsp;—&nbsp; *September 2022*
-
----
-
-## GitHub activity
+## GitHub Activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=sameerjohn1&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0B0F14&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3" alt="Sameer John's GitHub stats"/>
-<img height="160" src="https://streak-stats.demolab.com?user=sameerjohn1&theme=dark&hide_border=true&background=0B0F14&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=E6EDF3&dates=8B949E" alt="Sameer John's contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=sameerjohn1&theme=tokyonight&hide_border=true&background=0A1A44" alt="GitHub streak" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameerjohn1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1A44&title_color=38BDF8&text_color=C9D1D9&card_width=330" alt="Top languages" height="165"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sameerjohn1&bg_color=0A1A44&color=38BDF8&line=1D4ED8&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true" alt="Contribution graph" width="95%"/>
 
 </div>
 
----
+<br/>
 
-## Open to work
+## Open To
 
-**Frontend Developer · React.js Developer · Next.js Developer · MERN Stack Developer**
+React.js Developer · Frontend Developer · Next.js Developer · MERN Stack Developer · Frontend-focused Full Stack Developer
 
-Full-time or contract. Remote, or on-site and hybrid in Lahore. Available to join immediately.
+Full-time or contract. Remote (open to candidates in Pakistan), or on-site / hybrid in Lahore.
 
----
+<br/>
 
-## Contact
+## Let's Connect
 
 <div align="center">
 
-<a href="mailto:sameerprogrammer5@gmail.com"><img src="https://img.shields.io/badge/sameerprogrammer5@gmail.com-0B0F14?style=for-the-badge&labelColor=161B22&logo=gmail&logoColor=3FB950" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/sameer-john-dev/"><img src="https://img.shields.io/badge/sameer--john--dev-0B0F14?style=for-the-badge&labelColor=161B22&logo=linkedin&logoColor=3FB950" alt="LinkedIn"/></a>
-<a href="https://sameer-john-portfolio.vercel.app/"><img src="https://img.shields.io/badge/sameer--john--portfolio-0B0F14?style=for-the-badge&labelColor=161B22&logo=vercel&logoColor=3FB950" alt="Portfolio"/></a>
+<a href="mailto:sameerprogrammer5@gmail.com"><img src="https://img.shields.io/badge/Email-sameerprogrammer5%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sameer-john-dev/"><img src="https://img.shields.io/badge/LinkedIn-sameer--john--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://sameer-john-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sameer--john--portfolio.vercel.app-0A1A44?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
-<br/><br/>
-
-<sub>Happy to walk through any project or codebase on a call.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:071A4D,55:1537B8,100:0EA5E9" width="100%" alt=""/>
 
 </div>
